@@ -1,117 +1,127 @@
----
-layout: page
+﻿---
+layout: default
+title: SAM — Systèmes Auto-organisés Multimodaux
+description: "SAM étudie la co-création artistique entre humains et systèmes autonomes. Son sous-projet MultiSENSE explore la transparence des comportements collectifs et les interactions multimodales."
 permalink: /SAM/
+favicon: /pictures/SAM_GameIcon_256.ico
 ---
 
 <style>
-  .page-content p {
-    text-align: justify;
-  }
-
-  
-  .SAM-notice {
-  margin: 30px 0;
-  padding: 18px 20px;
-  border-left: 4px solid #777;
-  background: #f7f7f7;
-}
-
-.SAM-notice p {
-  margin-bottom: 0;
-}
+  .sam-page { color: #24243c; }
+  .sam-page .sam-intro { text-align: center; margin-bottom: 2rem; }
+  .sam-page .sam-logo { display: block; width: 280px; max-width: 100%; height: auto; margin: 0 auto 1rem; }
+  .sam-page h1 { margin-bottom: .35rem; }
+  .sam-page h2 { margin-top: 2rem; color: #24204f; }
+  .sam-page h3 { margin-top: 1.5rem; }
+  .sam-page .sam-subtitle { font-size: 1.2rem; margin-bottom: .5rem; }
+  .sam-page .sam-notice { margin: 1.5rem 0; padding: 1.2rem; border-left: 4px solid #6250b5; background: #f5f4fa; }
+  .sam-page .sam-notice > :last-child { margin-bottom: 0; }
+  .sam-page li { margin-bottom: .65rem; }
+  .sam-page .sam-footer { display: flex; align-items: center; gap: 1.25rem; margin-top: 2.5rem; }
+  .sam-page .sam-footer::before, .sam-page .sam-footer::after { content: ""; flex: 1; height: 1px; background: #dedbe9; }
+  .sam-page .sam-emblem { width: 64px; height: auto; }
 </style>
 
-# SAM
+<article class="sam-page" lang="fr" markdown="1">
 
-### Systèmes Auto-organisés Multimodaux: collaboration humain système autonome pour une tâche de co-création artistique.
---- 
+<header class="sam-intro">
+  <img class="sam-logo" src="{{ '/pictures/SAM_logo_original_fond_blanc.png' | relative_url }}" alt="Logo SAM" width="887" height="887">
+  <h1>SAM</h1>
+  <p class="sam-subtitle">Systèmes Auto-organisés Multimodaux</p>
+  <p>Co-création artistique entre humains et systèmes autonomes</p>
+</header>
 
-<section class="SAM-notice" markdown="1">
-🧑‍🎓 **Candidate**: *à déterminer*
-- **Directeur de thèse**: Vincent Rodin
-- **Encadrants**: Jérémy Rivière, Yann Glémarec 
-<BR>
-📍 Lab-STICC (CNRS UMR 6285), équipe INUIT , Université de Brest
-</section>
+**SAM est le projet global consacré à la collaboration entre plusieurs personnes et un système autonome auto-organisé.** Il explore la manière de partager l'initiative, les tâches et les responsabilités dans une création artistique commune, tout en permettant aux participants de comprendre et d'anticiper le comportement du système.
 
----
+**MultiSENSE est un sous-projet de SAM.** Il se concentre sur la transparence des comportements collectifs et sur leur traduction en informations visuelles, sonores et haptiques, afin de soutenir une collaboration naturelle et intelligible.
 
-### Résumé du projet
-Ce projet de recherche s'intéresse à la collaboration entre plusieurs utilisateurs et un système autonome
-auto-organisé dans un contexte de co-création artistique où l'humain partage la création avec un système
-autonome tout en restant responsable de l'œuvre réalisée. Il vise à définir un modèle de collaboration
-humain-système auto-organisé permettant de définir le partage des tâches et des responsabilités, les dynamiques de réallocation et, en particulier, les mécanismes de coordination et de transparence permettant
-au groupe de travailler ensemble en rendant visible et compréhensible le comportement de chacun des
-acteurs. L'illustration 1 (A) donne un exemple de scénario de collaboration où deux danseurs évoluent
-dans un même environnement (CAVE) permettant de simuler le système autonome et 1 (B) présente un
-système utilisé dans l'équipe pour interagir avec un système auto-organisé via des interacteurs tangibles. Le
-projet a également pour objectif d'améliorer la transparence du système autonome en expliquant l’origine
-des comportements collectifs, par la conception d'interactions naturelles et multimodales qui transmettent
-ces informations de manière interprétable et pertinente. A terme, il s’agit de favoriser la compréhension, l’anticipation et la coordination entre les utilisateurs et le système autonome, afin de soutenir des situations
-de co-création où les utilisateurs évoluent dans une collaboration humain-système autonome à initiative
-mixte.
+<aside class="sam-notice" markdown="1">
+**Ancrage scientifique et encadrement doctoral de SAM**
 
-### Contexte
+- **Laboratoire :** Lab-STICC (CNRS UMR 6285), équipe INUIT, Université de Brest.
+- **Doctorante ou doctorant :** à déterminer.
+- **Direction de thèse :** Jérémy Rivière.
+- **Encadrement :** Élodie Bouzekri et Yann Glémarec.
+</aside>
 
-Les arts numériques (media art) se caractérisent par leur lien étroit avec les nouvelles technologies, qui
-transforment les modalités de création, de perception et d’interaction. Ils permettent ainsi de revisiter certains composants fondamentaux de disciplines artistiques existantes : par exemple, en danse, la
-présence physique peut être reconfigurée par des interactions à distance en réalité virtuelle, tandis qu’en
-composition musicale, les modalités d’interaction peuvent devenir virtuelles, distribuées ou intégrées à
-l’environnement. Dans ce cadre, les pratiques artistiques numériques mobilisent fréquemment plusieurs
-modalités d’expression, en combinant le geste, le son ou la lumière dans des processus de création partagés.
-Les travaux sur les interfaces expressives et les environnements interactifs se sont ainsi intéressés à la
-manière de soutenir la collaboration entre plusieurs participants, ainsi qu’à l’articulation entre outils,
-modalités et formes d’expression hétérogènes. Toutefois, la question de la collaboration avec un
-système autonome, en particulier lorsqu’il est auto-organisé ou fondé sur des comportements émergents,
-reste encore peu explorée. Or, de tels systèmes ouvrent de nouvelles perspectives pour la co-création artistique, en permettant d’envisager des formes d’interaction où le système devient un acteur à part entière
-du processus créatif.
-Dans ce contexte, ce projet de recherche s’intéresse à la conception de la collaboration entre des utilisateurs et un système autonome. Il vise plus particulièrement à étudier la gestion du niveau d’autonomie
-du système, l’adaptation des interactions et la coordination entre les utilisateurs et ce système, dans une
-perspective de co-création artistique.
-Cette complexité est encore accentuée lorsque plusieurs utilisateurs interagissent simultanément avec
-un même système autonome. Une telle configuration soulève en effet des enjeux spécifiques, notamment
-en matière de coordination entre participants, de gestion d’actions concurrentes, de résolution de conflits
-potentiels et de priorisation des interventions. Dès lors, l’interaction entre plusieurs opérateurs humains
-et un système auto-organisé composé de nombreux agents apparaˆıt comme une problématique encore
-largement ouverte.
+## SAM : créer ensemble avec un système autonome
 
-### Problématique
+Les arts numériques associent gestes, mouvements, sons et lumière dans des espaces de création partagés. La danse, la musique, le dessin ou les installations interactives constituent ainsi des terrains pour étudier une collaboration dans laquelle les humains et le système peuvent proposer, réagir et faire évoluer une œuvre. Plusieurs résultats sont possibles et l'initiative peut passer d'un participant à l'autre au fil de l'activité.
 
-Les systèmes autonomes distribués, tels que les systèmes multi-agents ou les essaims robotiques, offrent
-des propriétés intéressantes en termes de robustesse et d’adaptation. Toutefois, leur nature décentralisée
-et leur comportement émergent rendent leur compréhension et leur contrôle difficiles pour les utilisateurs
-humains, en particulier dans des contextes collaboratifs impliquant plusieurs participants. Ces difficultés
-sont renforcées par des limitations telles que la latence dans la diffusion de l’information ou le manque de
-transparence qui compliquent l’interaction et la prise de décision.
-Ces deux problématiques sont abordées dans le cadre spécifique de la co-création artistique, qui constitue un terrain d’étude pertinent en raison de ses exigences en matière de coordination, d’interprétation
-et d’interaction en temps réel. Dans ce contexte, l’objectif du projet est de proposer un modèle de collaboration humain-système autonome permettant de concevoir des interactions naturelles et multimodales
-facilitant la co-création.
-Plus précisément, le projet poursuit trois objectifs principaux : (1) définir des modèles de partage des
-tˆaches et de modulation du niveau d’autonomie du système, (2) identifier et représenter les mécanismes
-d’auto-organisation afin de rendre le comportement du système compréhensible et transparente et (3)
-concevoir des interactions multimodales permettant de transmettre ces informations de manière efficace, en
-limitant la surcharge cognitive et en soutenant la collaboration entre utilisateurs. A terme, ces contributions visent à améliorer la compréhension, l’anticipation et la coordination dans les interactions humain-système
-autonome, et à favoriser l’émergence de formes de co-création dans lesquelles le système devient un acteur
-à part entière du processus artistique.
+Un système auto-organisé repose sur les interactions entre de nombreux agents : leur activité locale fait émerger un comportement collectif. Cette organisation offre des capacités d'adaptation, mais rend les évolutions du groupe parfois difficiles à interpréter. Un essaim peut se fragmenter, former des sous-groupes ou changer de régime sans que l'observation de chaque agent suffise à comprendre ce qui se produit.
 
-### Question de recherche
+SAM vise à définir un **modèle de collaboration à initiative mixte**, où les participants influencent le système tout en lui laissant une autonomie propre. Lorsque plusieurs personnes interviennent simultanément, ce modèle doit aussi soutenir leur coordination, la gestion d'actions concurrentes et la répartition des responsabilités. Les humains restent responsables de l'œuvre réalisée.
 
-Dans une perspective globale, ce projet de recherche vise à concevoir un système de co-création artistique
-dans lequel plusieurs utilisateurs se coordonnent et interagissent avec un système autonome au moyen
-d’interactions naturelles. Dans la continuité des problématiques précédemment exposées, trois questions
-de recherche structurantes émergent. Ces questions s’inscrivent à l’intersection de plusieurs domaines :
-l’Interaction Humain-Machine (IHM) pour la modélisation des interactions, les systèmes autonomes pour
-l’explicabilité des processus décisionnels, ainsi que la réalité étendue (XR) et les technologies haptiques
-pour la conception d’interactions et l’étude de la perception utilisateur.
+Trois questions structurent ce cadre de recherche :
 
-<section class="SAM-notice" markdown="1">
-- QR-1 Quel modèle de collaboration humains-système auto-organisé est adapté au processus de co-création
-artistique ?
-3
-<br /><br />
-- QR-2 Quelles informations sur le système auto-organisé doit-on rendre transparentes pour permettre aux
-utilisateurs de mieux expliquer et prédire son comportement (i.e. de s’en faire un modèle mental) ?
-<br /><br />
-- QR-3 Comment concevoir des interactions naturelles permettant aux utilisateurs de collaborer efficacement et de transmettre les informations de transparence, tout en évitant toute surcharge visuelle et
-cognitive ?
-</section>
+1. **Partager l'initiative.** Comment organiser la collaboration et faire évoluer le niveau d'autonomie du système au cours de la co-création ?
+2. **Comprendre le collectif.** Quelles informations rendre perceptibles pour expliquer et anticiper les comportements émergents ?
+3. **Interagir naturellement.** Comment mobiliser plusieurs modalités sensorielles pour soutenir la coordination sans surcharger l'attention ?
+
+<div class="sam-footer" aria-hidden="true">
+  <img class="sam-emblem" src="{{ '/pictures/SAM_embleme_original_fond_blanc.png' | relative_url }}" alt="" width="887" height="887" loading="lazy">
+</div>
+
+## MultiSENSE : rendre les comportements collectifs perceptibles
+
+*MULTImodal interaction with Self-organising autonomous systEms for humaN-swarm co-crEation*
+
+<aside class="sam-notice" markdown="1">
+**Positionnement dans SAM :** sous-projet consacré à l'interaction multimodale et à la transparence des systèmes auto-organisés.
+
+**Cadre envisagé :** proposition JCJC (Jeunes chercheuses et jeunes chercheurs), AAPG ANR 2027, axe E.04 « Interaction, robotique, univers immersifs » ; durée prévue de **42 mois**, coordination par **Yann Glémarec**.
+</aside>
+
+### Une représentation intermédiaire du collectif
+
+La contribution centrale de MultiSENSE est une **représentation intermédiaire reliant les dynamiques collectives à des informations interprétables par les utilisateurs**. Elle porte sur les propriétés du groupe et de l'interaction : cohésion, fragmentation, formation de sous-groupes, propagation d'une influence, réactivité aux interventions humaines ou transitions entre comportements.
+
+Cette représentation vise à rendre perceptible ce qui aide réellement à comprendre le système et à prévoir ses évolutions. Elle alimente une boucle d'interaction : les participants influencent le collectif ; ses dynamiques sont interprétées ; des retours sensoriels rendent les états pertinents accessibles ; les participants peuvent alors ajuster leurs actions.
+
+Par exemple, dans une activité qui mobilise déjà fortement la vue et l'ouïe, un retour haptique pourrait signaler une fragmentation ou une transition du collectif. Le choix des informations et de leur restitution sera étudié en fonction de l'activité, des modalités disponibles et de la charge perceptive.
+
+### Trois hypothèses à évaluer
+
+- **Initiative mixte :** une interaction fondée sur l'influence pourrait mieux concilier le sentiment de pouvoir agir des participants et l'autonomie perçue du système qu'un contrôle direct fixe.
+- **Transparence collective :** rendre accessibles certaines propriétés collectives et causales pourrait améliorer la compréhension et la prédiction par rapport à la seule observation du comportement.
+- **Complémentarité sensorielle :** des retours visuels, sonores et haptiques complémentaires pourraient améliorer la coordination et les performances, tout en réduisant la charge visuelle et cognitive par rapport à un retour uniquement visuel.
+
+### Un programme de recherche en quatre étapes
+
+1. **WP1 — Définir les comportements et le partage de l'initiative.** Sélectionner et paramétrer des comportements auto-organisés représentatifs, puis formaliser les mécanismes d'influence humaine et d'initiative autonome. Ce travail fournira un cadre expérimental contrôlé, en s'appuyant sur les plateformes existantes du Lab-STICC, notamment ATOL et le CERV dans EQUIPEX+ CONTINUUM, ainsi que sur les environnements XR et CAVE.
+
+2. **WP2 — Identifier les informations utiles à la compréhension.** Comparer différentes conditions de transparence lors d'une même tâche collaborative en réalité virtuelle. La reconnaissance des états, la prédiction des évolutions et la qualité des modèles mentaux permettront de définir la représentation intermédiaire des états collectifs et de l'interaction.
+
+3. **WP3 — Concevoir les retours multimodaux.** Étudier comment ajouter des indices visuels, sonores ou haptiques à une activité artistique en cours. Leur intensité, leur spatialisation, leur temporalité et leur localisation seront adaptées aux informations à transmettre. Les études compareront les combinaisons de modalités et leurs effets sur la compréhension, la coordination et la charge cognitive.
+
+4. **WP4 — Intégrer et évaluer la co-création.** Réunir ces composants dans une application immersive où participants et système autonome évoluent dans un espace virtuel partagé, avec suivi des mouvements. Le modèle complet sera comparé à des conditions de référence offrant moins de transparence ou des retours non adaptatifs.
+
+### Méthode et contributions attendues
+
+MultiSENSE suivra une démarche itérative combinant modélisation, conception d'interactions et études contrôlées auprès d'utilisateurs. Les composants seront évalués séparément avant leur intégration. Les mesures comportementales, questionnaires et entretiens porteront notamment sur la compréhension, l'anticipation, la coordination, le sentiment de pouvoir agir, l'autonomie perçue du système et l'engagement dans la co-création.
+
+Les études prévoiront le consentement éclairé des participants, la minimisation et la protection des données recueillies. Des collaborations avec l'écosystème artistique brestois pourront être explorées pour situer l'évaluation finale dans des pratiques de création.
+
+Les contributions attendues sont un modèle de partage de l'initiative, une représentation intelligible des états collectifs, des principes de conception de retours multimodaux et leur évaluation dans une application de co-création. Ces résultats alimenteront l'objectif global de SAM : permettre à plusieurs personnes et à un système auto-organisé de créer ensemble en comprenant mieux leurs actions respectives.
+
+<div class="sam-footer" aria-hidden="true">
+  <img class="sam-emblem" src="{{ '/pictures/SAM_embleme_original_fond_blanc.png' | relative_url }}" alt="" width="887" height="887" loading="lazy">
+</div>
+
+## POC en préparation : danser avec les essaims au festival RESSAC
+
+Dans la perspective d'une participation au **festival RESSAC à Brest**, nous préparons une preuve de concept (POC) permettant à un participant de **faire réagir des essaims virtuels en dansant**. Cette application associera le système d'animation sans marqueurs (*markerless*) d'Unreal Engine à une implémentation d'essaims, pour relier les mouvements du corps aux comportements collectifs des agents.
+
+Un premier cas d'application consistera à **estimer un niveau d'énergie à partir des mouvements du participant**, puis à utiliser cet indicateur pour moduler la dynamique des essaims :
+
+- **Énergie faible :** les essaims se figeront.
+- **Énergie intermédiaire :** les essaims s'animeront en réaction à la danse.
+- **Énergie trop importante :** les essaims adopteront un comportement chaotique.
+
+Le participant pourra ainsi explorer, par sa danse, les transitions entre immobilité, animation et chaos. Ce premier prototype constituera un cas d'application simple de SAM pour expérimenter l'influence du mouvement humain sur un système auto-organisé. Les seuils d'énergie et les transitions entre comportements seront ajustés pendant la préparation du POC.
+
+<div class="sam-footer" aria-hidden="true">
+  <img class="sam-emblem" src="{{ '/pictures/SAM_embleme_original_fond_blanc.png' | relative_url }}" alt="" width="887" height="887" loading="lazy">
+</div>
+
+</article>
