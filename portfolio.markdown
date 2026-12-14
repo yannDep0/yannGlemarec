@@ -50,6 +50,15 @@ permalink: /portfolio/
   margin: 0 auto 18px auto;
 }
 
+.project-card .project-logo {
+  width: 420px;
+  height: auto;
+}
+
+.project-card .project-logo-sam {
+  width: 220px;
+}
+
 .project-meta {
   color: #666;
   font-size: 0.95em;
@@ -151,21 +160,56 @@ This article presents a novel method for controlling a virtual audience system (
 --- 
 # Research projects {#projects}
 
-## MAVIS 
-### *Mise en scène d’agents virtuels crédibles pour l’évaluation expérimentale de la compréhension des interactions sociales.*
+<section class="project-card" markdown="1">
 
-🇫🇷 -- Les objectifs du projet inter-instituts brestois [MAVIS](https://yanndep0.github.io/yannGlemarec/MAVIS/) sont de moderniser un outil psychométrique et de l’adapter à des études plus contemporaines sur les interactions sociales, en se basant sur des technologies immersives et adaptatives.
+<img class="project-logo" src="{{ '/pictures/logo-mavis%20signature-transparent.png' | relative_url }}" alt="Logo MAVIS" loading="lazy">
 
-🇬🇧 -- The objectives of the inter-instituts brestois MAVIS project are to modernize a psychometric tool and adapt it to more contemporary research on social interactions, using immersive and adaptive technologies.
+## MAVIS
+### *Mise en scène d’agents virtuels crédibles pour l’évaluation expérimentale de la compréhension des interactions sociales*
 
-## CONSONENCE
-### *Modélisation d’agents sociaux intelligents et interactions multimodales pour des expériences immersives.*
+<p class="project-meta">LaTIM &amp; Lab-STICC · Pauline Saliou &amp; Yann Glémarec · Sept. 2026 – June 2028</p>
 
-The [**CONSONENCE**](https://yanndep0.github.io/yannGlemarec/CONSONENCE/) project aims to study collaboration between users and virtual agents within heterogeneous immersive environments populated by agents endowed with social interaction capabilities. More specifically, it focuses on the task of listening to narrative content (podcasts, streaming media, oral storytelling, or immersive stereoscopic videos) in a virtual space where embodied agents sustain narrative tension and encourage user interaction with the environment. Such a task, when performed in mixed reality (MR), raises significant scientific and technical challenges: users are physically distant, rely on diverse MR devices (CAVE systems, VR/AR headsets, tablets, screens), and consequently lose access to natural communication channels. This heterogeneity hinders collaboration and collective creativity [1], ultimately degrading user experience quality, engagement, and the emergence of spontaneous interactions.
+<div lang="fr" markdown="1">
+**FR —** MAVIS associe psychologie et informatique pour moderniser l'évaluation des faux pas sociaux et de la compréhension des intentions et émotions d'autrui. Des scènes animées sous Unreal Engine, peuplées d'agents virtuels crédibles, permettront de présenter des situations contrôlées et reproductibles. Le projet articule conception des comportements non verbaux, supervision par les psychologues, évaluation des usages et validation psychométrique.
 
-## SAM 
-[Link](https://yanndep0.github.io/yannGlemarec/SAM/)
-## Page en construction / Work in progress 🚧
+Un prolongement doctoral est envisagé autour d'agents sociaux adaptatifs : faire évoluer leurs comportements pendant l'interaction tout en préservant leur crédibilité et la maîtrise du protocole expérimental.
+</div>
+
+<div lang="en" markdown="1">
+**EN —** MAVIS brings together psychology and computer science to modernize the assessment of social faux pas and the understanding of others' intentions and emotions. Animated scenes in Unreal Engine will provide controlled, reproducible situations featuring believable virtual agents. The project combines non-verbal behaviour design, supervision tools for psychologists, user evaluation and psychometric validation. A possible doctoral follow-up would investigate adaptive social agents while preserving experimental control.
+</div>
+
+<div class="project-links">
+  <a href="{{ '/MAVIS/' | relative_url }}">Découvrir MAVIS / Explore MAVIS</a>
+</div>
+
+</section>
+
+<section class="project-card" markdown="1">
+
+<img class="project-logo project-logo-sam" src="{{ '/pictures/SAM_logo_original_fond_blanc.png' | relative_url }}" alt="Logo SAM" width="887" height="887" loading="lazy">
+
+## SAM
+### *Systèmes Auto-organisés Multimodaux*
+
+<p class="project-meta">Lab-STICC · Équipe INUIT · Université de Brest</p>
+
+<div lang="fr" markdown="1">
+**FR —** SAM étudie la co-création artistique entre plusieurs personnes et un système autonome auto-organisé. Le projet porte sur le partage de l'initiative, la coordination et la compréhension des comportements collectifs. Son sous-projet **MultiSENSE** explore la manière de rendre ces dynamiques perceptibles par des retours visuels, sonores et haptiques, en limitant la surcharge cognitive.
+
+Un **POC est en préparation pour une participation au festival RESSAC à Brest** : une application Unreal Engine utilisera l'animation sans marqueurs pour faire réagir des essaims à la danse d'un participant. L'énergie estimée à partir des mouvements modulera leur comportement, de l'immobilité au chaos.
+</div>
+
+<div lang="en" markdown="1">
+**EN —** SAM investigates artistic co-creation between people and a self-organising autonomous system, focusing on shared initiative, coordination and the understanding of collective behaviour. Its **MultiSENSE** subproject explores visual, auditory and haptic feedback to make these dynamics intelligible while limiting cognitive overload. A proof of concept is being prepared for participation in Brest's RESSAC festival, using markerless animation in Unreal Engine to let a dancer influence virtual swarms through movement energy.
+</div>
+
+<div class="project-links">
+  <a href="{{ '/SAM/' | relative_url }}">Découvrir SAM / Explore SAM</a>
+</div>
+
+</section>
+
 ---
 
 <img src="{{ '/pictures/ScannedAvatar.jpg' | relative_url }}" alt="Three point of view of my scanned avatar in the STAGE application." width="700" style="display: block; margin: 0 auto; margin-top: 15px;" />
